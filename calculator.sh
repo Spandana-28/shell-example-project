@@ -1,3 +1,6 @@
 $nulc
+
+#Addition function
+
 X= a+b
-y= a-b
+
